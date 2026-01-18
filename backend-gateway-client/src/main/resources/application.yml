@@ -20,10 +20,13 @@ spring:
           backend-gateway-client:
             provider: my-provider
             client-id: backend-gateway-client
-            client-secret: <ключ от клиента backend-gateway-client>
+            client-secret: ba7CsanP2ItO1OWZ6Wr85AGbu9TrMoRt
             authorization-grant-type: authorization_code
             redirect-uri: "http://backend-gateway-client:9090/login/oauth2/code/{registrationId}"
             scope: openid
+
+
         provider:
           my-provider:
             issuer-uri: http://backend-keycloak-auth:8080/auth/realms/ITM
+
